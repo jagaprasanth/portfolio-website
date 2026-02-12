@@ -1,0 +1,63 @@
+
+h1 {
+   color:rgb(37, 178, 98);
+   background-color: rgb(255, 247, 240);
+   border-width:13px 5px 15px 5px;
+   border-style:double;
+   border-right-style:inset ;
+   border-left-style: inset;
+   border-right-color:blue ;
+   border-left-color:blue;
+   border-left-width:10px;
+   border-right-width:10px;
+   width:30%;
+   border;2px solid black;
+   width:400px;
+   margin:0 auto;
+   border-color:black:
+
+}
+.intro {
+    text-align: center;
+    border-radius:50%;
+    border width: 15%;
+    object-fit: cover;
+}
+p{
+    text-indent: 200px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 150%;
+    
+}
+h2{
+    text-align: center;
+     color:rgb(178, 37, 37);
+   background-color: rgb(255, 247, 240);
+   border-width:13px 5px 15px 5px;
+   border-style:double;
+   border-right-style:inset ;
+   border-left-style: inset;
+   border-right-color:blue ;
+   border-left-color:blue;
+   border-left-width:10px;
+   border-right-width:10px;
+   width:10%;
+   border;2px solid black;
+   width:100px;
+   margin:0 auto;
+
+
+}
+ul{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+li{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text indent:40px;
+    font-size:150%;
+}
+*{
+    background-color: blanchedalmond;
+}
